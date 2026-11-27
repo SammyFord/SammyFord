@@ -1,7 +1,10 @@
 # Hi, I'm Tio Chun Yi 👋
 
 Game programming student at **DigiPen Institute of Technology Singapore**
-(BS in Computer Science in Interactive Media and Game Development, expected 2029).
+(BS in Computer Science in Interactive Media and Game Development).
+
+Was a artist, now programmer since 2025, September. Been struggling so hard,
+but now doing well and continue striving to get better.
 
 I build **enemy AI and gameplay systems in C++**, and I design them to be
 data-driven, so designers can tune them without touching code.
