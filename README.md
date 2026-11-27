@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Tio Chun Yi 👋
 
-<!--
-**SammyFord/SammyFord** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game programming student at **DigiPen Institute of Technology Singapore**
+(BS in Computer Science in Interactive Media and Game Development, expected 2029).
 
-Here are some ideas to get you started:
+I build **enemy AI and gameplay systems in C++**, and I design them to be
+data-driven, so designers can tune them without touching code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've built recently
+- **Enemy AI for a custom C++ engine (GAM200, 6-person team):** A* pathfinding,
+  a 5-state finite state machine, sound-based hearing, data-driven difficulty tiers
+  and guard placement around objectives
+- **Beyond the NeXus:** particle and physics systems on an entity component system
+- **ZORB on Earth:** 2 microgames in C, built in 2 weeks
+
+### Tools
+C++20 · C · CMake · Git · Visual Studio · Unity · Unreal Engine · Maya · Photoshop
+
+### Links
+[LinkedIn](https://www.linkedin.com/in/tio-chun-yi-9928b71a3/) ·
+[Demo reel](https://vimeo.com/1034339040) ·
+[Portfolio](https://drive.google.com/drive/u/0/folders/1JYvBUMrXn_QARN1pjqBUJs5b2QWDfYsA)
